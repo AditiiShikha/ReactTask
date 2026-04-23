@@ -19,9 +19,7 @@ export default function Landing() {
 
         <div className="flex gap-3">
           <Link to="/auth">
-            <button className="border px-4 py-1 rounded-lg">
-              Sign in
-            </button>
+            <button className="border px-4 py-1 rounded-lg">Sign in</button>
           </Link>
           <Link to="/auth">
             <button className="border px-4 py-1 rounded-lg">
@@ -32,7 +30,7 @@ export default function Landing() {
       </div>
 
       {/* HERO */}
-      <div className="flex flex-col md:flex-row items-center px-10 pt-16 pb-24 relative z-10">
+      <div className="flex flex-col md:flex-row items-center px-10 pt-16 pb-28 relative z-10">
 
         {/* LEFT */}
         <div className="flex-1">
@@ -68,64 +66,48 @@ export default function Landing() {
         </div>
       </div>
 
-      {/* CURVED LINE (FIXED) */}
-      <div className="absolute bottom-24 left-0 w-full z-0">
+      {/* 🔥 CURVE — MORE CURVED VERSION */}
+      <div className="absolute bottom-40 left-0 w-full z-0">
         <svg viewBox="0 0 1440 320">
           <path
             fill="none"
             stroke="#2dd4bf"
             strokeWidth="3"
-            d="M0,250 C300,350 900,100 1440,250"
+            d="M0,280 C300,420 900,60 1440,280"
           />
         </svg>
       </div>
 
       {/* FEATURES */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 px-10 pt-16 pb-20 relative z-10">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 px-10 pt-12 pb-20 relative z-10">
 
-        {/* FEATURE 1 */}
         <div className="flex items-center gap-4">
-          <div className="bg-white text-black p-4 rounded-xl">
-            💻
-          </div>
+          <div className="bg-white text-black p-4 rounded-xl">💻</div>
           <div>
             <h3 className="font-semibold">Instant Web & App</h3>
-            <p className="text-gray-300 text-sm">
-              Start selling today
-            </p>
+            <p className="text-gray-300 text-sm">Start selling today</p>
           </div>
         </div>
 
-        {/* FEATURE 2 */}
         <div className="flex items-center gap-4">
-          <div className="bg-white text-black p-4 rounded-xl">
-            %
-          </div>
+          <div className="bg-white text-black p-4 rounded-xl">%</div>
           <div>
             <h3 className="font-semibold">Integrated payments</h3>
-            <p className="text-gray-300 text-sm">
-              &lt;1% transaction fees
-            </p>
+            <p className="text-gray-300 text-sm">&lt;1% transaction fees</p>
           </div>
         </div>
 
-        {/* FEATURE 3 */}
         <div className="flex items-center gap-4">
-          <div className="bg-white text-black p-4 rounded-xl">
-            🚚
-          </div>
+          <div className="bg-white text-black p-4 rounded-xl">🚚</div>
           <div>
             <h3 className="font-semibold">
               Integrated global delivery
             </h3>
-            <p className="text-gray-300 text-sm">
-              Live tracking
-            </p>
+            <p className="text-gray-300 text-sm">Live tracking</p>
           </div>
         </div>
 
       </div>
-
     </div>
   );
 }
